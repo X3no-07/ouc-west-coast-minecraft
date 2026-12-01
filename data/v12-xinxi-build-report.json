@@ -1,0 +1,198 @@
+{
+ "jobs": {
+  "N": {
+   "file": "OUC-West-Coast-v12-Xinxi-North.litematic",
+   "name": "OUC-West-Coast-v12-Xinxi-North",
+   "regions": 1,
+   "total_volume": 352800,
+   "total_blocks": 53343,
+   "enclosing_size": [
+    100,
+    36,
+    98
+   ],
+   "bytes": 12093,
+   "validation": {
+    "file": "OUC-West-Coast-v12-Xinxi-North.litematic",
+    "name": "OUC-West-Coast-v12-Xinxi-North",
+    "regions": [
+     {
+      "name": "XinxiN",
+      "position": [
+       1000,
+       -50,
+       520
+      ],
+      "size": [
+       100,
+       36,
+       98
+      ],
+      "palette_size": 35,
+      "blocks": 53343,
+      "tile_entities": 0
+     }
+    ],
+    "total_volume": 352800,
+    "total_blocks": 53343,
+    "enclosing_size": [
+     100,
+     36,
+     98
+    ],
+    "checks": {
+     "file_readable": true,
+     "data_version_4189": true,
+     "schematic_version_5": true,
+     "region_count": true,
+     "total_blocks_match": true,
+     "total_blocks_equals_expected": true,
+     "no_missing_cells": true,
+     "no_extra_cells": true,
+     "all_palette_names_valid": true
+    },
+    "passed": true,
+    "missing_cells": 0,
+    "extra_cells": 0,
+    "missing_sample": [],
+    "extra_sample": []
+   },
+   "build_info": {
+    "box_origin": [
+     1000,
+     -50,
+     520
+    ],
+    "box_size": [
+     100,
+     36,
+     98
+    ],
+    "box_volume": 352800,
+    "copied_from_v11": 58423,
+    "junk_cleared_from_v11": 1524,
+    "design_blocks": 21856,
+    "design_overwrote_v11_cells": 20362,
+    "design_added_cells": 1494,
+    "deletions_listed": 19604,
+    "deletions_cleared_solid": 5050,
+    "final_blocks": 53343,
+    "design_stats": {
+     "shell_cells_read": 34843,
+     "slot_cells": 447,
+     "recolored_cells": 18490,
+     "floor_line_cells": 521,
+     "roof_cells": 3641,
+     "glass_cells": 262,
+     "bay_cells": 1104,
+     "bay_cells_glass": 350,
+     "east_block_new_roof": 1508,
+     "east_block_cut_cells": 19604,
+     "skylight_cells": 324,
+     "plaza_trees": 112,
+     "roof_plant": 36
+    }
+   }
+  },
+  "S": {
+   "file": "OUC-West-Coast-v12-Xinxi-South.litematic",
+   "name": "OUC-West-Coast-v12-Xinxi-South",
+   "regions": 1,
+   "total_volume": 472680,
+   "total_blocks": 72690,
+   "enclosing_size": [
+    130,
+    36,
+    101
+   ],
+   "bytes": 22146,
+   "validation": {
+    "file": "OUC-West-Coast-v12-Xinxi-South.litematic",
+    "name": "OUC-West-Coast-v12-Xinxi-South",
+    "regions": [
+     {
+      "name": "XinxiS",
+      "position": [
+       970,
+       -50,
+       760
+      ],
+      "size": [
+       130,
+       36,
+       101
+      ],
+      "palette_size": 30,
+      "blocks": 72690,
+      "tile_entities": 7
+     }
+    ],
+    "total_volume": 472680,
+    "total_blocks": 72690,
+    "enclosing_size": [
+     130,
+     36,
+     101
+    ],
+    "checks": {
+     "file_readable": true,
+     "data_version_4189": true,
+     "schematic_version_5": true,
+     "region_count": true,
+     "total_blocks_match": true,
+     "total_blocks_equals_expected": true,
+     "no_missing_cells": true,
+     "no_extra_cells": true,
+     "all_palette_names_valid": true
+    },
+    "passed": true,
+    "missing_cells": 0,
+    "extra_cells": 0,
+    "missing_sample": [],
+    "extra_sample": []
+   },
+   "build_info": {
+    "box_origin": [
+     970,
+     -50,
+     760
+    ],
+    "box_size": [
+     130,
+     36,
+     101
+    ],
+    "box_volume": 472680,
+    "copied_from_v11": 65994,
+    "junk_cleared_from_v11": 1949,
+    "design_blocks": 32931,
+    "design_overwrote_v11_cells": 24286,
+    "design_added_cells": 8645,
+    "deletions_listed": 0,
+    "deletions_cleared_solid": 0,
+    "final_blocks": 72690,
+    "design_stats": {
+     "shell_cells_read": 31966,
+     "slot_cells": 379,
+     "recolored_cells": 18860,
+     "floor_line_cells": 873,
+     "roof_cells": 3099,
+     "glass_cells": 315,
+     "bay_cells": 512,
+     "east_bar_cells": 4860,
+     "east_bar_wall": 2880,
+     "east_bar_glass": 306,
+     "east_bar_roof": 1215,
+     "atrium_frame": 384,
+     "atrium_glass": 435,
+     "atrium_brace": 22,
+     "east_step_roof_cells": 1248,
+     "plaza_trees": 112,
+     "roof_plant": 48,
+     "sign_blocks": 7
+    }
+   }
+  }
+ },
+ "elapsed_s": 6.4
+}

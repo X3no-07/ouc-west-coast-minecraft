@@ -1,0 +1,87 @@
+{
+ "litematics": {
+  "complex": {
+   "cleared": 247846,
+   "applied": 268289,
+   "wrong_after_apply": 0,
+   "leftover_in_box": 0
+  },
+  "north": {
+   "cleared": 58423,
+   "applied": 53343,
+   "wrong_after_apply": 0,
+   "leftover_in_box": 0
+  },
+  "south": {
+   "cleared": 65994,
+   "applied": 72690,
+   "wrong_after_apply": 0,
+   "leftover_in_box": 0
+  }
+ },
+ "boxes": {
+  "complex": {
+   "origin": [
+    1100,
+    -50,
+    618
+   ],
+   "size": [
+    241,
+    43,
+    183
+   ],
+   "blocks": 268289
+  },
+  "north": {
+   "origin": [
+    1000,
+    -50,
+    520
+   ],
+   "size": [
+    100,
+    36,
+    98
+   ],
+   "blocks": 53343
+  },
+  "south": {
+   "origin": [
+    970,
+    -50,
+    760
+   ],
+   "size": [
+    130,
+    36,
+    101
+   ],
+   "blocks": 72690
+  }
+ },
+ "cells_changed": 150304,
+ "affected_region_files": [
+  "r.1.1.mca",
+  "r.2.1.mca"
+ ],
+ "outside_region_files_changed": [],
+ "extra_region_files": [],
+ "renders": {
+  "topdown": "v12-out/overall_topdown.png",
+  "iso_sw": "v12-out/overall_iso_SW.png"
+ },
+ "elapsed_s": 28.3,
+ "iso_rerender": {
+  "reason": "first iso had a white void on the complex west face (column renderer cannot see recessed portal faces)",
+  "fix": "re-rendered with the 945-cell west-portal overlay from apply_and_render_v12.py (x1158-1160, y-35..-17, z662-734)",
+  "script": "render_overall_iso_fix.py"
+ },
+ "observations": [
+  "blue cross on the plaza ground between the info buildings and the complex (blue_concrete strips, roughly x986-1004 N-S and z688-690 E-W): verified identical in the v11 original, pre-existing v11 ground decoration, outside all three boxes, untouched by the paste. It reads very bright in the iso view.",
+  "north building south face shows a thin white strip at ground floor in the iso (recessed glass porch, same renderer limitation as the complex portal; no overlay built for it). Top-down and the single-building elevation renders show it correctly.",
+  "south building blue flat roof is very saturated vs the grey surroundings; that is the design (blue flat roof per the dusk aerial photo), not a render error.",
+  "no interpenetration or floating blocks between the three buildings; roads and plaza connect; labels all legible on the top-down."
+ ],
+ "test_world": "staging-overall/OUC-West-Coast-overall"
+}

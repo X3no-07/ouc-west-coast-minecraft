@@ -1,0 +1,315 @@
+{
+ "file": "OUC-West-Coast-v12-Learning-Complex.litematic",
+ "name": "OUC-West-Coast-v12-Learning-Complex",
+ "regions": 1,
+ "total_volume": 1896429,
+ "total_blocks": 268289,
+ "enclosing_size": [
+  241,
+  43,
+  183
+ ],
+ "bytes": 89272,
+ "validation": {
+  "file": "OUC-West-Coast-v12-Learning-Complex.litematic",
+  "name": "OUC-West-Coast-v12-Learning-Complex",
+  "regions": [
+   {
+    "name": "LearningComplex",
+    "position": [
+     1100,
+     -50,
+     618
+    ],
+    "size": [
+     241,
+     43,
+     183
+    ],
+    "palette_size": 57,
+    "blocks": 268289,
+    "tile_entities": 1
+   }
+  ],
+  "total_volume": 1896429,
+  "total_blocks": 268289,
+  "enclosing_size": [
+   241,
+   43,
+   183
+  ],
+  "checks": {
+   "file_readable": true,
+   "data_version_4189": true,
+   "schematic_version_5": true,
+   "region_count": true,
+   "total_blocks_match": true,
+   "total_blocks_equals_expected": true,
+   "no_missing_cells": true,
+   "no_extra_cells": true,
+   "all_palette_names_valid": true
+  },
+  "passed": true,
+  "missing_cells": 0,
+  "extra_cells": 0,
+  "missing_sample": [],
+  "extra_sample": []
+ },
+ "sign_text_verified": [
+  "中国海洋大学",
+  "西海岸校区欢迎您",
+  "",
+  ""
+ ],
+ "schematics_path": null,
+ "build_info": {
+  "box_origin": [
+   1100,
+   -50,
+   618
+  ],
+  "box_size": [
+   241,
+   43,
+   183
+  ],
+  "box_volume": 1896429,
+  "copied_from_v11": 247846,
+  "design_blocks": 65905,
+  "design_overwrote_v11_cells": 29886,
+  "design_added_cells": 36019,
+  "ground_blocks": 12632,
+  "ground_overwrote_v11_cells": 9207,
+  "ground_added_cells": 3425,
+  "ground_deletions": 580,
+  "ground_stats": {
+   "east_paving": 2317,
+   "skipped_not_ground_or_above": 430,
+   "levelled_flat": 320,
+   "levelled_force": 65,
+   "east_lawn": 7175,
+   "tree_planter": 20,
+   "tree_trunk": 80,
+   "tree_leaves": 200,
+   "south_paving": 1536,
+   "south_lawn": 1344,
+   "skipped_bbox": {
+    "count": 430,
+    "x": [
+     1259,
+     1340
+    ],
+    "z": [
+     640,
+     760
+    ]
+   },
+   "skipped_sample": [
+    [
+     1259,
+     685
+    ],
+    [
+     1259,
+     686
+    ],
+    [
+     1259,
+     688
+    ],
+    [
+     1259,
+     689
+    ],
+    [
+     1259,
+     690
+    ],
+    [
+     1259,
+     691
+    ],
+    [
+     1259,
+     692
+    ],
+    [
+     1259,
+     693
+    ],
+    [
+     1259,
+     694
+    ],
+    [
+     1259,
+     695
+    ],
+    [
+     1259,
+     696
+    ],
+    [
+     1259,
+     697
+    ]
+   ]
+  },
+  "deletions_listed": 209698,
+  "deletions_cleared_solid": 10015,
+  "deletions_already_air": 199662,
+  "junk_cleared_from_v11": 8986,
+  "junk_by_block": {
+   "minecraft:tall_grass": 222,
+   "minecraft:short_grass": 610,
+   "minecraft:light": 4594,
+   "minecraft:glowstone": 3067,
+   "minecraft:allium": 2,
+   "minecraft:lightning_rod": 9,
+   "minecraft:cauldron": 13,
+   "minecraft:end_rod": 10,
+   "minecraft:andesite_wall": 153,
+   "minecraft:stone_pressure_plate": 10,
+   "minecraft:cobblestone_wall": 10,
+   "minecraft:smoker": 4,
+   "minecraft:barrel": 6,
+   "minecraft:blast_furnace": 5,
+   "minecraft:daylight_detector": 105,
+   "minecraft:iron_trapdoor": 132,
+   "minecraft:stone_brick_wall": 5,
+   "minecraft:oak_door": 6,
+   "minecraft:iron_door": 7,
+   "minecraft:oxeye_daisy": 13,
+   "minecraft:grindstone": 1,
+   "minecraft:cornflower": 2
+  },
+  "final_blocks": 268289,
+  "design_stats": {
+   "podium_quartz": 530,
+   "podium_cap": 73,
+   "podium_slit": 119,
+   "podium_banner": 38,
+   "podium_entry_shadow": 42,
+   "podium_bay_glass": 75,
+   "podium_bay_transom": 42,
+   "podium_bay_mullion": 30,
+   "podium_top_parapet": 25,
+   "tower_fin_light": 320,
+   "tower_cap": 73,
+   "tower_fin_dark": 320,
+   "portal_shadow_band": 92,
+   "portal_lintel_a": 74,
+   "tower_fin_over_lintel": 74,
+   "tower_parapet": 74,
+   "glass_hall_band": 146,
+   "glass_hall_transom": 73,
+   "portal_jamb_b": 108,
+   "portal_lintel_b": 62,
+   "portal_fill_b": 155,
+   "portal_jamb_c": 102,
+   "portal_lintel_c": 25,
+   "portal_fill_c": 175,
+   "portal_jamb_d": 96,
+   "portal_lintel_d": 19,
+   "portal_fill_d": 152,
+   "portal_glass": 72,
+   "portal_glass_mullion_h": 48,
+   "portal_glass_mullion_v": 105,
+   "terrace_quartz": 148,
+   "canopy_glass": 136,
+   "canopy_tie_rod": 18,
+   "south_fin_light": 1104,
+   "south_cap": 95,
+   "south_fin_dark": 1081,
+   "north_fin_light": 1104,
+   "north_cap": 95,
+   "north_fin_dark": 1081,
+   "podium_south_fin": 1020,
+   "podium_north_fin": 1020,
+   "podium_east_fin": 730,
+   "podium_south_shadow_band": 102,
+   "podium_north_shadow_band": 102,
+   "west_shadow_band": 73,
+   "east_shadow_band": 73,
+   "east_annex_fill": 3504,
+   "east_annex_fin": 730,
+   "east_annex_base": 146,
+   "east_annex_terrace": 730,
+   "east_fin_light": 660,
+   "east_fin_dark": 660,
+   "east_slot_glass": 77,
+   "east_slot_mullion_h": 70,
+   "east_slot_lintel": 13,
+   "east_slot_mullion_v": 126,
+   "skylight_glass": 1008,
+   "skylight_mullion": 117,
+   "skylight_frame": 518,
+   "skylight_curb": 140,
+   "roof_clutter_fix": 2,
+   "roof_plant_box": 18,
+   "roof_plant_top": 18,
+   "plaza_paving": 3321,
+   "plaza_ring": 312,
+   "plaza_lawn": 140,
+   "sign_board": 28,
+   "sign_board_end": 2,
+   "sign_letters": 59,
+   "sign_heart": 23,
+   "sign_text_block": 1,
+   "sign_hedge": 48,
+   "lamp_post": 72,
+   "lamp_head": 81,
+   "lamp_banner": 27,
+   "tree_planter": 16,
+   "tree_trunk": 64,
+   "tree_leaves": 160,
+   "staircase": 2849,
+   "terrace_step": 2270,
+   "terrace_green": 346,
+   "north_base_fin": 2514,
+   "north_base_slit": 222,
+   "north_base_roof": 3875,
+   "south_base_fin": 3660,
+   "south_base_slit": 324,
+   "south_base_roof": 4339,
+   "north_bar_fin": 972,
+   "north_bar_slit": 84,
+   "north_bar_roof": 435,
+   "north_bar_parapet": 88,
+   "north_east_bar_fin": 84,
+   "north_east_bar_roof": 441,
+   "north_east_bar_parapet": 84,
+   "south_west_bar_fin": 992,
+   "south_west_bar_slit": 108,
+   "south_west_bar_roof": 621,
+   "south_west_bar_parapet": 100,
+   "south_east_part_fin": 1264,
+   "south_east_part_slit": 136,
+   "south_east_part_roof": 1411,
+   "south_east_part_parapet": 200,
+   "court_floor": 8064,
+   "atrium_balustrade": 910,
+   "atrium_east_glass": 1196,
+   "atrium_east_transom": 253,
+   "atrium_east_mullion": 314,
+   "atrium_boat": 2375,
+   "atrium_boat_chain": 16,
+   "atrium_boat_wire": 84,
+   "atrium_bridge_deck": 328,
+   "atrium_bridge_beam": 328,
+   "atrium_bridge_balustrade": 164,
+   "atrium_stair": 252,
+   "atrium_stair_wall": 36,
+   "atrium_stair_rail": 8,
+   "atrium_landing": 49,
+   "atrium_grid": 780,
+   "atrium_floor": 1479,
+   "atrium_desk": 25,
+   "atrium_desk_front": 5,
+   "atrium_planter": 44,
+   "atrium_bookshelf": 352,
+   "atrium_gallery_bookshelf": 352
+  }
+ },
+ "elapsed_s": 6.4
+}

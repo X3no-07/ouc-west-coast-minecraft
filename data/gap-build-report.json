@@ -1,0 +1,88 @@
+{
+  "regions": {
+    "GapMain": {
+      "origin": [
+        995,
+        -50,
+        618
+      ],
+      "size": [
+        105,
+        43,
+        244
+      ],
+      "base_cells": 106246,
+      "design_cells": 18561,
+      "deleted_cells": 15732,
+      "final_cells": 91546,
+      "tile_entities": 7,
+      "stats": {
+        "blue_replaced_in_place": 48,
+        "blue_cells_total": 711,
+        "blue_cells_addressed": 48,
+        "levelled_columns": 14560,
+        "level_deleted_cells": 15827,
+        "lawn_cells": 7074,
+        "road_cells": 1708,
+        "road_dash_cells": 122,
+        "trees": 660,
+        "shrub_cells": 164,
+        "lamps": 360,
+        "booth_roof": 9,
+        "booth_wall": 36,
+        "booth_windows": 2,
+        "booth_apron": 25
+      }
+    },
+    "GapNorth": {
+      "origin": [
+        1100,
+        -50,
+        520
+      ],
+      "size": [
+        57,
+        43,
+        98
+      ],
+      "base_cells": 18553,
+      "design_cells": 1055,
+      "deleted_cells": 0,
+      "final_cells": 18592,
+      "tile_entities": 0,
+      "stats": {
+        "lawn_cells": 1016,
+        "trees": 45
+      }
+    },
+    "GapBlue": {
+      "origin": [
+        1041,
+        -50,
+        520
+      ],
+      "size": [
+        3,
+        43,
+        98
+      ],
+      "base_cells": 1176,
+      "design_cells": 210,
+      "deleted_cells": 13,
+      "final_cells": 1163,
+      "tile_entities": 0,
+      "stats": {
+        "blue_courtyard_to_stone": 135,
+        "blue_replaced_in_place": 75,
+        "blue_deleted_in_building": 3,
+        "blue_courtyard_stray_deleted": 10,
+        "blue_cells_total": 223,
+        "blue_cells_addressed": 223
+      }
+    }
+  },
+  "total_cells": 111301,
+  "file": "OUC-West-Coast-v12-Gap.litematic",
+  "total_volume": 1354500,
+  "seconds": 7.9
+}
